@@ -178,3 +178,4 @@ each new post: `- "<quote>" — <Name>`.
 - "In 58 years of Berkshire management, most of my capital-allocation decisions have been no better than so-so." — Warren Buffett
 - "The speculator’s primary interest lies in anticipating and profiting from market fluctuations. The investor’s primary interest lies in acquiring and holding suitable securities at suitable prices." — Benjamin Graham
 - "A cigar butt found on the street that has only one puff left in it may not offer much of a smoke, but the “bargain purchase” will make that puff all profit." — Warren Buffett
+- "It’s simple: if riskier investments reliably produced higher returns, they wouldn’t be riskier!" — Howard Marks

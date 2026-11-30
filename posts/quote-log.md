@@ -180,3 +180,4 @@ each new post: `- "<quote>" — <Name>`.
 - "A cigar butt found on the street that has only one puff left in it may not offer much of a smoke, but the “bargain purchase” will make that puff all profit." — Warren Buffett
 - "It’s simple: if riskier investments reliably produced higher returns, they wouldn’t be riskier!" — Howard Marks
 - "Investment students need only two well-taught courses — How to Value a Business, and How to Think About Market Prices." — Warren Buffett
+- "The margin of safety is always dependent on the price paid. It will be large at one price, small at some higher price, nonexistent at some still higher price." — Benjamin Graham

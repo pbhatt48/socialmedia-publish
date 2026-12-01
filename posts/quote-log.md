@@ -182,3 +182,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Investment students need only two well-taught courses — How to Value a Business, and How to Think About Market Prices." — Warren Buffett
 - "The margin of safety is always dependent on the price paid. It will be large at one price, small at some higher price, nonexistent at some still higher price." — Benjamin Graham
 - "A great investment opportunity occurs when a marvelous business encounters a one-time huge, but solvable, problem." — Warren Buffett
+- "A stock-market decline is as routine as a January blizzard in Colorado. If you’re prepared, it can’t hurt you." — Peter Lynch

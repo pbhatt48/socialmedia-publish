@@ -185,3 +185,4 @@ each new post: `- "<quote>" — <Name>`.
 - "A stock-market decline is as routine as a January blizzard in Colorado. If you’re prepared, it can’t hurt you." — Peter Lynch
 - "The market may ignore business success for a while, but eventually will confirm it." — Warren Buffett
 - "Have patience. Stocks don’t go up immediately." — Walter Schloss
+- "We want the business to be (1) one that we can understand; (2) with favorable long-term prospects; (3) operated by honest and competent people; and (4) available at a very attractive price." — Warren Buffett

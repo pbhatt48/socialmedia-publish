@@ -184,3 +184,4 @@ each new post: `- "<quote>" — <Name>`.
 - "A great investment opportunity occurs when a marvelous business encounters a one-time huge, but solvable, problem." — Warren Buffett
 - "A stock-market decline is as routine as a January blizzard in Colorado. If you’re prepared, it can’t hurt you." — Peter Lynch
 - "The market may ignore business success for a while, but eventually will confirm it." — Warren Buffett
+- "Have patience. Stocks don’t go up immediately." — Walter Schloss

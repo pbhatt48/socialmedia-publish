@@ -187,3 +187,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Have patience. Stocks don’t go up immediately." — Walter Schloss
 - "We want the business to be (1) one that we can understand; (2) with favorable long-term prospects; (3) operated by honest and competent people; and (4) available at a very attractive price." — Warren Buffett
 - "Experience is what you got when you didn’t get what you wanted." — Howard Marks
+- "The weeds wither away in significance as the flowers bloom. Over time, it takes just a few winners to work wonders." — Warren Buffett

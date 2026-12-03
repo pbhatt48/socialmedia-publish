@@ -186,3 +186,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The market may ignore business success for a while, but eventually will confirm it." — Warren Buffett
 - "Have patience. Stocks don’t go up immediately." — Walter Schloss
 - "We want the business to be (1) one that we can understand; (2) with favorable long-term prospects; (3) operated by honest and competent people; and (4) available at a very attractive price." — Warren Buffett
+- "Experience is what you got when you didn’t get what you wanted." — Howard Marks

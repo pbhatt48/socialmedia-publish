@@ -188,3 +188,4 @@ each new post: `- "<quote>" — <Name>`.
 - "We want the business to be (1) one that we can understand; (2) with favorable long-term prospects; (3) operated by honest and competent people; and (4) available at a very attractive price." — Warren Buffett
 - "Experience is what you got when you didn’t get what you wanted." — Howard Marks
 - "The weeds wither away in significance as the flowers bloom. Over time, it takes just a few winners to work wonders." — Warren Buffett
+- "The only way to avoid mistakes is not to invest—which is the biggest mistake of all." — Sir John Templeton

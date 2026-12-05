@@ -190,3 +190,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The weeds wither away in significance as the flowers bloom. Over time, it takes just a few winners to work wonders." — Warren Buffett
 - "The only way to avoid mistakes is not to invest—which is the biggest mistake of all." — Sir John Templeton
 - "We will never become dependent on the kindness of strangers." — Warren Buffett
+- "Does the company have products or services with sufficient market potential to make possible a sizable increase in sales for at least several years?" — Philip A. Fisher

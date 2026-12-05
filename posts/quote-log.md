@@ -191,3 +191,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The only way to avoid mistakes is not to invest—which is the biggest mistake of all." — Sir John Templeton
 - "We will never become dependent on the kindness of strangers." — Warren Buffett
 - "Does the company have products or services with sufficient market potential to make possible a sizable increase in sales for at least several years?" — Philip A. Fisher
+- "Have a philosophy of investment and try to follow it." — Walter Schloss

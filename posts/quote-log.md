@@ -193,3 +193,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Does the company have products or services with sufficient market potential to make possible a sizable increase in sales for at least several years?" — Philip A. Fisher
 - "Have a philosophy of investment and try to follow it." — Walter Schloss
 - "The key to investing is not assessing how much an industry is going to affect society, or how much it will grow, but rather determining the competitive advantage of any given company and, above all, the durability of that advantage." — Warren Buffett
+- "The biggest investing errors come not from factors that are informational or analytical, but from those that are psychological." — Howard Marks

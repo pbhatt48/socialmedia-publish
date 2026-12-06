@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Pagella;src:url(../../../studio/fonts/texgyrepagella-regular.otf)}
+  @font-face{font-family:Pagella;font-style:italic;src:url(../../../studio/fonts/texgyrepagella-italic.otf)}
+  @font-face{font-family:Inter;src:url(../../../studio/fonts/Inter-Regular.woff2)}
+  :root{--bg:#0d0f12;--ink:#efe8d8;--gold:#c9a96a;--gold-dim:rgba(201,169,106,.55);--mute:#8a8578}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1350px;background:var(--bg);overflow:hidden}
+  .card{position:relative;width:1080px;height:1350px;
+    background:
+      radial-gradient(ellipse 70% 45% at 50% 28%, rgba(201,169,106,.10), transparent 70%),
+      radial-gradient(ellipse 120% 80% at 50% 110%, rgba(0,0,0,.6), transparent 60%),
+      linear-gradient(#111419,#0b0d10);
+    color:var(--ink);font-family:Pagella,serif}
+  .grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay}
+  .frame{position:absolute;inset:36px;border:1px solid rgba(201,169,106,.22)}
+  .eyebrow{position:absolute;top:84px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:22px;
+    font-family:Inter,sans-serif;font-size:17px;letter-spacing:.38em;color:var(--gold);text-transform:uppercase}
+  .eyebrow i{display:block;width:90px;height:1px;background:var(--gold-dim)}
+  #art{position:absolute;top:150px;left:90px;width:900px;height:480px}
+  .text{position:absolute;left:120px;right:120px;top:680px;text-align:center;color:var(--ink)}
+  .text .big{font-style:italic;font-size:64px;line-height:1.16;letter-spacing:-.005em}
+  .text .body{font-size:50px;line-height:1.24}
+  .text em{color:var(--gold);font-style:italic}
+  .text .small{margin-top:30px;font-family:Inter,sans-serif;font-size:20px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .hook .text{top:640px}
+  .hook .text .big{font-size:96px;line-height:1.08}
+  .quote #art{display:none}
+  .quote .text{top:250px}
+  .quote .text .big{font-size:60px;line-height:1.2}
+  .quote .text .big .mk{color:var(--gold)}
+  .byline{margin-top:54px;display:flex;flex-direction:column;align-items:center;gap:14px}
+  .byline .rule{width:60px;height:1px;background:var(--gold-dim);margin-bottom:12px}
+  .byline .name{font-size:42px;letter-spacing:.2em}
+  .byline .src{font-style:italic;font-size:24px;color:var(--mute)}
+  .counter{position:absolute;bottom:72px;right:84px;font-family:Inter,sans-serif;font-size:16px;letter-spacing:.3em;color:var(--mute)}
+  .handle{position:absolute;bottom:72px;left:84px;font-family:Inter,sans-serif;font-size:16px;letter-spacing:.3em;color:var(--mute);text-transform:uppercase}
+  .tagline{position:absolute;bottom:150px;left:0;right:0;text-align:center;font-family:Inter,sans-serif;font-size:20px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+  .tagline:before{content:"";display:block;width:60px;height:1px;background:var(--gold-dim);margin:0 auto 26px}
+</style></head>
+<body><div class="card" id="card">
+  <svg class="grain" width="1080" height="1350"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+  <div class="frame"></div>
+  <div class="eyebrow"><i></i><span id="eyebrow"></span><i></i></div>
+  <svg id="art" viewBox="0 0 900 480"></svg>
+  <div class="text" id="text"></div>
+  <div class="tagline" id="tagline" style="display:none">Learn. Think. Allocate. Compound.</div>
+  <div class="handle">@capitalallocatormachine</div>
+  <div class="counter" id="counter"></div>
+</div>
+<script>
+const S = window.SLIDE;
+document.getElementById('card').classList.add(S.kind);
+document.getElementById('eyebrow').textContent = S.eyebrow;
+document.getElementById('art').innerHTML = S.art || '';
+document.getElementById('counter').textContent = S.n + ' / ' + S.total;
+document.getElementById('text').innerHTML = S.html;
+if (S.kind === 'closing') document.getElementById('tagline').style.display = 'block';
+</script>
+</body></html>

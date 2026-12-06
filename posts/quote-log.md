@@ -192,3 +192,4 @@ each new post: `- "<quote>" — <Name>`.
 - "We will never become dependent on the kindness of strangers." — Warren Buffett
 - "Does the company have products or services with sufficient market potential to make possible a sizable increase in sales for at least several years?" — Philip A. Fisher
 - "Have a philosophy of investment and try to follow it." — Walter Schloss
+- "The key to investing is not assessing how much an industry is going to affect society, or how much it will grow, but rather determining the competitive advantage of any given company and, above all, the durability of that advantage." — Warren Buffett

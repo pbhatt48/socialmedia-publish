@@ -195,3 +195,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The key to investing is not assessing how much an industry is going to affect society, or how much it will grow, but rather determining the competitive advantage of any given company and, above all, the durability of that advantage." — Warren Buffett
 - "The biggest investing errors come not from factors that are informational or analytical, but from those that are psychological." — Howard Marks
 - "Charlie and I decided long ago that in an investment lifetime it’s just too hard to make hundreds of smart decisions." — Warren Buffett
+- "Invest in distressed businesses in distressed industries." — Mohnish Pabrai

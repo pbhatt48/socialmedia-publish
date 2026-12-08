@@ -197,3 +197,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Charlie and I decided long ago that in an investment lifetime it’s just too hard to make hundreds of smart decisions." — Warren Buffett
 - "Invest in distressed businesses in distressed industries." — Mohnish Pabrai
 - "The single most important decision in evaluating a business is pricing power." — Warren Buffett
+- "When leverage works, it magnifies your gains. Your spouse thinks you’re clever, and your neighbors get envious. But leverage is addictive." — Warren Buffett

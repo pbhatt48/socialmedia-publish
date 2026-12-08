@@ -199,3 +199,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The single most important decision in evaluating a business is pricing power." — Warren Buffett
 - "When leverage works, it magnifies your gains. Your spouse thinks you’re clever, and your neighbors get envious. But leverage is addictive." — Warren Buffett
 - "Mr. Market has another endearing characteristic: He doesn’t mind being ignored. If his quotation is uninteresting to you today, he will be back with a new one tomorrow." — Warren Buffett
+- "Do not let anyone else run your business, unless (1) you can supervise his performance with adequate care and comprehension or (2) you have unusually strong reasons for placing implicit confidence in his integrity and ability." — Benjamin Graham

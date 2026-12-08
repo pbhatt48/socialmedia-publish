@@ -201,3 +201,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Mr. Market has another endearing characteristic: He doesn’t mind being ignored. If his quotation is uninteresting to you today, he will be back with a new one tomorrow." — Warren Buffett
 - "Do not let anyone else run your business, unless (1) you can supervise his performance with adequate care and comprehension or (2) you have unusually strong reasons for placing implicit confidence in his integrity and ability." — Benjamin Graham
 - "[Interest rates] act on financial valuations the way gravity acts on matter: The higher the rate, the greater the downward pull." — Warren Buffett
+- "Does the company have a short-range or long-range outlook in regard to profits?" — Philip A. Fisher

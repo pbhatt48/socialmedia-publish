@@ -198,3 +198,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Invest in distressed businesses in distressed industries." — Mohnish Pabrai
 - "The single most important decision in evaluating a business is pricing power." — Warren Buffett
 - "When leverage works, it magnifies your gains. Your spouse thinks you’re clever, and your neighbors get envious. But leverage is addictive." — Warren Buffett
+- "Mr. Market has another endearing characteristic: He doesn’t mind being ignored. If his quotation is uninteresting to you today, he will be back with a new one tomorrow." — Warren Buffett

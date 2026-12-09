@@ -202,3 +202,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Do not let anyone else run your business, unless (1) you can supervise his performance with adequate care and comprehension or (2) you have unusually strong reasons for placing implicit confidence in his integrity and ability." — Benjamin Graham
 - "[Interest rates] act on financial valuations the way gravity acts on matter: The higher the rate, the greater the downward pull." — Warren Buffett
 - "Does the company have a short-range or long-range outlook in regard to profits?" — Philip A. Fisher
+- "We believe that a policy of portfolio concentration may well decrease risk if it raises, as it should, both the intensity with which an investor thinks about a business and the comfort-level he must feel with its economic characteristics before buying into it." — Warren Buffett

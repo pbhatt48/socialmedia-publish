@@ -204,3 +204,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Does the company have a short-range or long-range outlook in regard to profits?" — Philip A. Fisher
 - "We believe that a policy of portfolio concentration may well decrease risk if it raises, as it should, both the intensity with which an investor thinks about a business and the comfort-level he must feel with its economic characteristics before buying into it." — Warren Buffett
 - "What counts for most people in investing is not how much they know, but rather how realistically they define what they don't know." — Warren Buffett
+- "The extravagance of any corporate office is directly proportional to management’s reluctance to reward the shareholders." — Peter Lynch

@@ -207,3 +207,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The extravagance of any corporate office is directly proportional to management’s reluctance to reward the shareholders." — Peter Lynch
 - "Risk control is the best route to loss avoidance. Risk avoidance, on the other hand, is likely to lead to return avoidance as well." — Howard Marks
 - "Viewed individually, each company’s capital investment decision appeared cost-effective and rational; viewed collectively, the decisions neutralized each other and were irrational." — Warren Buffett
+- "Buy good companies. Don’t overpay. Do nothing." — Terry Smith

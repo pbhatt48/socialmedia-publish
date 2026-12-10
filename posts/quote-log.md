@@ -205,3 +205,4 @@ each new post: `- "<quote>" — <Name>`.
 - "We believe that a policy of portfolio concentration may well decrease risk if it raises, as it should, both the intensity with which an investor thinks about a business and the comfort-level he must feel with its economic characteristics before buying into it." — Warren Buffett
 - "What counts for most people in investing is not how much they know, but rather how realistically they define what they don't know." — Warren Buffett
 - "The extravagance of any corporate office is directly proportional to management’s reluctance to reward the shareholders." — Peter Lynch
+- "Risk control is the best route to loss avoidance. Risk avoidance, on the other hand, is likely to lead to return avoidance as well." — Howard Marks

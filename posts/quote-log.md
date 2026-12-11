@@ -208,3 +208,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Risk control is the best route to loss avoidance. Risk avoidance, on the other hand, is likely to lead to return avoidance as well." — Howard Marks
 - "Viewed individually, each company’s capital investment decision appeared cost-effective and rational; viewed collectively, the decisions neutralized each other and were irrational." — Warren Buffett
 - "Buy good companies. Don’t overpay. Do nothing." — Terry Smith
+- "My successor will need one other particular strength: the ability to fight off the ABCs of business decay, which are arrogance, bureaucracy and complacency." — Warren Buffett

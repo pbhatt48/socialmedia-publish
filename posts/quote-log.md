@@ -209,3 +209,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Viewed individually, each company’s capital investment decision appeared cost-effective and rational; viewed collectively, the decisions neutralized each other and were irrational." — Warren Buffett
 - "Buy good companies. Don’t overpay. Do nothing." — Terry Smith
 - "My successor will need one other particular strength: the ability to fight off the ABCs of business decay, which are arrogance, bureaucracy and complacency." — Warren Buffett
+- "First, widespread fear is your friend as an investor, because it serves up bargain purchases. Second, personal fear is your enemy." — Warren Buffett

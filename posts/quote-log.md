@@ -211,3 +211,4 @@ each new post: `- "<quote>" — <Name>`.
 - "My successor will need one other particular strength: the ability to fight off the ABCs of business decay, which are arrogance, bureaucracy and complacency." — Warren Buffett
 - "First, widespread fear is your friend as an investor, because it serves up bargain purchases. Second, personal fear is your enemy." — Warren Buffett
 - "The way to win is to work, work, work, work and hope to have a few insights." — Charlie Munger
+- "Intelligent investing is not complex, though that is far from saying that it is easy." — Warren Buffett

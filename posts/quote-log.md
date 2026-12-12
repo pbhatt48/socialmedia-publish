@@ -212,3 +212,4 @@ each new post: `- "<quote>" — <Name>`.
 - "First, widespread fear is your friend as an investor, because it serves up bargain purchases. Second, personal fear is your enemy." — Warren Buffett
 - "The way to win is to work, work, work, work and hope to have a few insights." — Charlie Munger
 - "Intelligent investing is not complex, though that is far from saying that it is easy." — Warren Buffett
+- "Our purchases of Wells Fargo in 1990 were helped by a chaotic market in bank stocks. The disarray was appropriate: Month by month the foolish loan decisions of once well-regarded banks were put on public display." — Warren Buffett

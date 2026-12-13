@@ -216,3 +216,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The perfect stock would be attached to the perfect company, and the perfect company has to be engaged in a perfectly simple business, and the perfectly simple business ought to have a perfectly boring name." — Peter Lynch
 - "To the extent we have been successful, it is because we concentrated on identifying one-foot hurdles that we could step over rather than because we acquired any ability to clear seven-foot bars." — Warren Buffett
 - "In my experience, times of laxness have always been followed eventually by corrections in which penalties are imposed." — Howard Marks
+- "In the short run the market acts as a voting machine; in the long run it becomes a weighing machine." — Benjamin Graham

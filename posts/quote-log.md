@@ -214,3 +214,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Intelligent investing is not complex, though that is far from saying that it is easy." — Warren Buffett
 - "Our purchases of Wells Fargo in 1990 were helped by a chaotic market in bank stocks. The disarray was appropriate: Month by month the foolish loan decisions of once well-regarded banks were put on public display." — Warren Buffett
 - "The perfect stock would be attached to the perfect company, and the perfect company has to be engaged in a perfectly simple business, and the perfectly simple business ought to have a perfectly boring name." — Peter Lynch
+- "To the extent we have been successful, it is because we concentrated on identifying one-foot hurdles that we could step over rather than because we acquired any ability to clear seven-foot bars." — Warren Buffett

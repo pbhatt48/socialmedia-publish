@@ -219,3 +219,4 @@ each new post: `- "<quote>" — <Name>`.
 - "In the short run the market acts as a voting machine; in the long run it becomes a weighing machine." — Benjamin Graham
 - "One investment rule at Berkshire has not and will not change: Never risk permanent loss of capital." — Warren Buffett
 - "For, sad to say, the poor fellow has incurable emotional problems. At times he feels euphoric and can see only the favorable factors affecting the business." — Warren Buffett
+- "We have seen much more money made and kept by ‘ordinary people’ who were temperamentally well suited for the investment process than by those who lacked this quality, even though they had an extensive knowledge of finance, accounting, and stock-market lore." — Benjamin Graham

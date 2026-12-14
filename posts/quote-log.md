@@ -217,3 +217,4 @@ each new post: `- "<quote>" — <Name>`.
 - "To the extent we have been successful, it is because we concentrated on identifying one-foot hurdles that we could step over rather than because we acquired any ability to clear seven-foot bars." — Warren Buffett
 - "In my experience, times of laxness have always been followed eventually by corrections in which penalties are imposed." — Howard Marks
 - "In the short run the market acts as a voting machine; in the long run it becomes a weighing machine." — Benjamin Graham
+- "One investment rule at Berkshire has not and will not change: Never risk permanent loss of capital." — Warren Buffett

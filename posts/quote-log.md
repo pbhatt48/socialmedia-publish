@@ -221,3 +221,4 @@ each new post: `- "<quote>" — <Name>`.
 - "For, sad to say, the poor fellow has incurable emotional problems. At times he feels euphoric and can see only the favorable factors affecting the business." — Warren Buffett
 - "We have seen much more money made and kept by ‘ordinary people’ who were temperamentally well suited for the investment process than by those who lacked this quality, even though they had an extensive knowledge of finance, accounting, and stock-market lore." — Benjamin Graham
 - "The real secret to investing is that there is no secret to investing." — Seth Klarman
+- "‘The bottom’ is the day before the recovery begins. Thus it’s absolutely impossible to know when the bottom has been reached . . . ever." — Howard Marks

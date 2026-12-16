@@ -222,3 +222,4 @@ each new post: `- "<quote>" — <Name>`.
 - "We have seen much more money made and kept by ‘ordinary people’ who were temperamentally well suited for the investment process than by those who lacked this quality, even though they had an extensive knowledge of finance, accounting, and stock-market lore." — Benjamin Graham
 - "The real secret to investing is that there is no secret to investing." — Seth Klarman
 - "‘The bottom’ is the day before the recovery begins. Thus it’s absolutely impossible to know when the bottom has been reached . . . ever." — Howard Marks
+- "Even the intelligent investor is likely to need considerable will power to keep from following the crowd." — Benjamin Graham

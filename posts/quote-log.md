@@ -223,3 +223,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The real secret to investing is that there is no secret to investing." — Seth Klarman
 - "‘The bottom’ is the day before the recovery begins. Thus it’s absolutely impossible to know when the bottom has been reached . . . ever." — Howard Marks
 - "Even the intelligent investor is likely to need considerable will power to keep from following the crowd." — Benjamin Graham
+- "Owners of stocks, however, too often let the capricious and often irrational behavior of their fellow owners cause them to behave irrationally as well." — Warren Buffett

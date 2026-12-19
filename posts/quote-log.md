@@ -225,3 +225,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Even the intelligent investor is likely to need considerable will power to keep from following the crowd." — Benjamin Graham
 - "Owners of stocks, however, too often let the capricious and often irrational behavior of their fellow owners cause them to behave irrationally as well." — Warren Buffett
 - "Any investment strategy that fails to recognize the insidious effect of taxes and inflation fails to recognize the true nature of the investment environment and thus is severely handicapped." — Sir John Templeton
+- "Buying a cyclical after several years of record earnings and when the p/e ratio has hit a low point is a proven method for losing half your money in a short period of time." — Peter Lynch

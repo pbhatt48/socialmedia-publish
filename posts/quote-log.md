@@ -227,3 +227,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Any investment strategy that fails to recognize the insidious effect of taxes and inflation fails to recognize the true nature of the investment environment and thus is severely handicapped." — Sir John Templeton
 - "Buying a cyclical after several years of record earnings and when the p/e ratio has hit a low point is a proven method for losing half your money in a short period of time." — Peter Lynch
 - "Market commentators and investment managers who glibly refer to “growth” and “value” styles as contrasting approaches to investment are displaying their ignorance, not their sophistication." — Warren Buffett
+- "Our experience tends to confirm a long-held notion that being prepared, on a few occasions in a lifetime, to act promptly in scale, in doing some simple and logical thing, will often dramatically improve the financial results of that lifetime." — Charlie Munger

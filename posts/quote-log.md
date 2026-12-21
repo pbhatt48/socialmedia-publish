@@ -230,3 +230,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Our experience tends to confirm a long-held notion that being prepared, on a few occasions in a lifetime, to act promptly in scale, in doing some simple and logical thing, will often dramatically improve the financial results of that lifetime." — Charlie Munger
 - "Time is your friend, impulse is your enemy." — John C. Bogle
 - "Charlie and I view the marketable common stocks that Berkshire owns as interests in businesses, not as ticker symbols to be bought or sold based on their “chart” patterns, the “target” prices of analysts or the opinions of media pundits." — Warren Buffett
+- "I’m not entitled to have an opinion on this subject unless I can state the arguments against my position better than the people do who are supporting it." — Charlie Munger

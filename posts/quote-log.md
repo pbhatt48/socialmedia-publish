@@ -232,3 +232,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Charlie and I view the marketable common stocks that Berkshire owns as interests in businesses, not as ticker symbols to be bought or sold based on their “chart” patterns, the “target” prices of analysts or the opinions of media pundits." — Warren Buffett
 - "I’m not entitled to have an opinion on this subject unless I can state the arguments against my position better than the people do who are supporting it." — Charlie Munger
 - ". . . a very important principle in investing is you don’t have to make it back the way you lost it." — Warren Buffett
+- "Do not be fearful or negative too often." — Sir John Templeton

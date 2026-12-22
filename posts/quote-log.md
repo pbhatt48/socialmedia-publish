@@ -233,3 +233,4 @@ each new post: `- "<quote>" — <Name>`.
 - "I’m not entitled to have an opinion on this subject unless I can state the arguments against my position better than the people do who are supporting it." — Charlie Munger
 - ". . . a very important principle in investing is you don’t have to make it back the way you lost it." — Warren Buffett
 - "Do not be fearful or negative too often." — Sir John Templeton
+- "As they say in poker, ‘If you’ve been in the game 30 minutes and you don’t know who the patsy is, you’re the patsy.’" — Warren Buffett

@@ -238,3 +238,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Most great investments begin in discomfort." — Howard Marks
 - "Nothing sedates rationality like large doses of effortless money." — Warren Buffett
 - "A moat that must be continuously rebuilt will eventually be no moat at all." — Warren Buffett
+- "We may never know where we’re going, but we’d better have a good idea where we are." — Howard Marks

@@ -237,3 +237,4 @@ each new post: `- "<quote>" — <Name>`.
 - "In my opinion, investment success will not be produced by arcane formulae, computer programs or signals flashed by the price behavior of stocks and markets." — Warren Buffett
 - "Most great investments begin in discomfort." — Howard Marks
 - "Nothing sedates rationality like large doses of effortless money." — Warren Buffett
+- "A moat that must be continuously rebuilt will eventually be no moat at all." — Warren Buffett

@@ -236,3 +236,4 @@ each new post: `- "<quote>" — <Name>`.
 - "As they say in poker, ‘If you’ve been in the game 30 minutes and you don’t know who the patsy is, you’re the patsy.’" — Warren Buffett
 - "In my opinion, investment success will not be produced by arcane formulae, computer programs or signals flashed by the price behavior of stocks and markets." — Warren Buffett
 - "Most great investments begin in discomfort." — Howard Marks
+- "Nothing sedates rationality like large doses of effortless money." — Warren Buffett

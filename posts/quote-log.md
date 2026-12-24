@@ -240,3 +240,4 @@ each new post: `- "<quote>" — <Name>`.
 - "A moat that must be continuously rebuilt will eventually be no moat at all." — Warren Buffett
 - "We may never know where we’re going, but we’d better have a good idea where we are." — Howard Marks
 - "We feel noble intentions should be checked periodically against results." — Warren Buffett
+- "The light can at any time go from green to red without pausing at yellow." — Warren Buffett

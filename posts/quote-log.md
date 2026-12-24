@@ -241,3 +241,4 @@ each new post: `- "<quote>" — <Name>`.
 - "We may never know where we’re going, but we’d better have a good idea where we are." — Howard Marks
 - "We feel noble intentions should be checked periodically against results." — Warren Buffett
 - "The light can at any time go from green to red without pausing at yellow." — Warren Buffett
+- "The stock market is a giant distraction to the business of investing." — John C. Bogle

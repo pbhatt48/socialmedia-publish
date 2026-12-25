@@ -243,3 +243,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The light can at any time go from green to red without pausing at yellow." — Warren Buffett
 - "The stock market is a giant distraction to the business of investing." — John C. Bogle
 - "The mood swings of the securities markets resemble the movement of a pendulum." — Howard Marks
+- "Owners are not inspired by what the asset itself can produce — it will remain lifeless forever — but rather by the belief that others will desire it even more avidly in the future." — Warren Buffett

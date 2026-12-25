@@ -244,3 +244,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The stock market is a giant distraction to the business of investing." — John C. Bogle
 - "The mood swings of the securities markets resemble the movement of a pendulum." — Howard Marks
 - "Owners are not inspired by what the asset itself can produce — it will remain lifeless forever — but rather by the belief that others will desire it even more avidly in the future." — Warren Buffett
+- "If you’re not willing to react with equanimity to a market price decline of 50% two or three times a century, you’re not fit to be a common shareholder." — Charlie Munger

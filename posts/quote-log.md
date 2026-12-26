@@ -245,3 +245,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The mood swings of the securities markets resemble the movement of a pendulum." — Howard Marks
 - "Owners are not inspired by what the asset itself can produce — it will remain lifeless forever — but rather by the belief that others will desire it even more avidly in the future." — Warren Buffett
 - "If you’re not willing to react with equanimity to a market price decline of 50% two or three times a century, you’re not fit to be a common shareholder." — Charlie Munger
+- "Those people who can sit quietly for decades when they own a farm or apartment house too often become frenetic when they are exposed to a stream of stock quotations and accompanying commentators delivering an implied message of ‘Don’t just sit there, do something.’" — Warren Buffett

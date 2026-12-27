@@ -249,3 +249,4 @@ each new post: `- "<quote>" — <Name>`.
 - "But, surprise – none of these blockbuster events made the slightest dent in Ben Graham’s investment principles." — Warren Buffett
 - "Does the company have outstanding labor and personnel relations?" — Philip A. Fisher
 - "We have embraced the 21st century by entering such cutting-edge industries as brick, carpet, insulation and paint. Try to control your excitement." — Warren Buffett
+- "If options aren't a form of compensation, what are they? If compensation isn't an expense, what is it?" — Warren Buffett

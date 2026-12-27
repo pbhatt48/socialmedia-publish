@@ -248,3 +248,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Those people who can sit quietly for decades when they own a farm or apartment house too often become frenetic when they are exposed to a stream of stock quotations and accompanying commentators delivering an implied message of ‘Don’t just sit there, do something.’" — Warren Buffett
 - "But, surprise – none of these blockbuster events made the slightest dent in Ben Graham’s investment principles." — Warren Buffett
 - "Does the company have outstanding labor and personnel relations?" — Philip A. Fisher
+- "We have embraced the 21st century by entering such cutting-edge industries as brick, carpet, insulation and paint. Try to control your excitement." — Warren Buffett

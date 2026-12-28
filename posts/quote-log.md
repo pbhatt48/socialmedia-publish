@@ -252,3 +252,4 @@ each new post: `- "<quote>" — <Name>`.
 - "If options aren't a form of compensation, what are they? If compensation isn't an expense, what is it?" — Warren Buffett
 - "Does the company have a worthwhile profit margin?" — Philip A. Fisher
 - "The dedicated diworseifier seeks out merchandise that is (1) overpriced, and (2) completely beyond his or her realm of understanding." — Peter Lynch
+- "Don’t do something, just stand there." — John C. Bogle

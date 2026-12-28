@@ -251,3 +251,4 @@ each new post: `- "<quote>" — <Name>`.
 - "We have embraced the 21st century by entering such cutting-edge industries as brick, carpet, insulation and paint. Try to control your excitement." — Warren Buffett
 - "If options aren't a form of compensation, what are they? If compensation isn't an expense, what is it?" — Warren Buffett
 - "Does the company have a worthwhile profit margin?" — Philip A. Fisher
+- "The dedicated diworseifier seeks out merchandise that is (1) overpriced, and (2) completely beyond his or her realm of understanding." — Peter Lynch

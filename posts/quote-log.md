@@ -254,3 +254,4 @@ each new post: `- "<quote>" — <Name>`.
 - "The dedicated diworseifier seeks out merchandise that is (1) overpriced, and (2) completely beyond his or her realm of understanding." — Peter Lynch
 - "Don’t do something, just stand there." — John C. Bogle
 - "Fixate on arbitrage." — Mohnish Pabrai
+- "Use book value as a starting point to try and establish the value of the enterprise." — Walter Schloss

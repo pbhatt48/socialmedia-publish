@@ -255,3 +255,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Don’t do something, just stand there." — John C. Bogle
 - "Fixate on arbitrage." — Mohnish Pabrai
 - "Use book value as a starting point to try and establish the value of the enterprise." — Walter Schloss
+- "Charlie and I would much rather earn a lumpy 15% over time than a smooth 12%." — Warren Buffett

@@ -258,3 +258,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Charlie and I would much rather earn a lumpy 15% over time than a smooth 12%." — Warren Buffett
 - "Be unreliable. Do not faithfully do what you have engaged to do." — Charlie Munger
 - "Price is the most important factor to use in relation to value." — Walter Schloss
+- "In the long term, there is a 100 percent correlation between the success of the company and the success of its stock." — Peter Lynch

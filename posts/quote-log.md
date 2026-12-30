@@ -259,3 +259,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Be unreliable. Do not faithfully do what you have engaged to do." — Charlie Munger
 - "Price is the most important factor to use in relation to value." — Walter Schloss
 - "In the long term, there is a 100 percent correlation between the success of the company and the success of its stock." — Peter Lynch
+- "To the man with only a hammer, every problem looks like a nail." — Charlie Munger

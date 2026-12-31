@@ -260,3 +260,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Price is the most important factor to use in relation to value." — Walter Schloss
 - "In the long term, there is a 100 percent correlation between the success of the company and the success of its stock." — Peter Lynch
 - "To the man with only a hammer, every problem looks like a nail." — Charlie Munger
+- "Don’t look for the needle in the haystack. Just buy the haystack!" — John C. Bogle

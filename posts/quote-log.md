@@ -262,3 +262,4 @@ each new post: `- "<quote>" — <Name>`.
 - "To the man with only a hammer, every problem looks like a nail." — Charlie Munger
 - "Don’t look for the needle in the haystack. Just buy the haystack!" — John C. Bogle
 - "Nobody can predict interest rates, the future direction of the economy, or the stock market. Dismiss all such forecasts and concentrate on what’s actually happening to the companies in which you’ve invested." — Peter Lynch
+- "Those who invest only when commentators are upbeat end up paying a heavy price for meaningless reassurance." — Warren Buffett

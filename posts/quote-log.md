@@ -261,3 +261,4 @@ each new post: `- "<quote>" — <Name>`.
 - "In the long term, there is a 100 percent correlation between the success of the company and the success of its stock." — Peter Lynch
 - "To the man with only a hammer, every problem looks like a nail." — Charlie Munger
 - "Don’t look for the needle in the haystack. Just buy the haystack!" — John C. Bogle
+- "Nobody can predict interest rates, the future direction of the economy, or the stock market. Dismiss all such forecasts and concentrate on what’s actually happening to the companies in which you’ve invested." — Peter Lynch

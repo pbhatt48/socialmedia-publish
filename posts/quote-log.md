@@ -264,3 +264,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Nobody can predict interest rates, the future direction of the economy, or the stock market. Dismiss all such forecasts and concentrate on what’s actually happening to the companies in which you’ve invested." — Peter Lynch
 - "Those who invest only when commentators are upbeat end up paying a heavy price for meaningless reassurance." — Warren Buffett
 - "Does the company have depth to its management?" — Philip A. Fisher
+- "Following Ben’s teachings, Charlie and I let our marketable equities tell us by their operating results — not by their daily, or even yearly, price quotations — whether our investments are successful." — Warren Buffett

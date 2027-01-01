@@ -265,3 +265,4 @@ each new post: `- "<quote>" — <Name>`.
 - "Those who invest only when commentators are upbeat end up paying a heavy price for meaningless reassurance." — Warren Buffett
 - "Does the company have depth to its management?" — Philip A. Fisher
 - "Following Ben’s teachings, Charlie and I let our marketable equities tell us by their operating results — not by their daily, or even yearly, price quotations — whether our investments are successful." — Warren Buffett
+- "Investing consists of exactly one thing: dealing with the future." — Howard Marks
